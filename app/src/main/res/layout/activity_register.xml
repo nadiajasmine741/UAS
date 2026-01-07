@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#8DB2E9"
+    android:padding="24dp"
+    tools:context=".Register">
+
+    <!-- Judul -->
+    <TextView
+        android:id="@+id/txt_tulisan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="REGISTRASI"
+        android:fontFamily="@font/playwriteautas_regular"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#2C3E50"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="80dp" />
+
+    <!-- Username -->
+    <EditText
+        android:id="@+id/etUsername"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Username"
+        android:layout_below="@id/txt_tulisan"
+        android:layout_marginTop="40dp"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:inputType="textPersonName" />
+
+    <!-- Password -->
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:layout_below="@id/etUsername"
+        android:layout_marginTop="16dp"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:inputType="textPassword" />
+
+    <!-- Konfirmasi Password -->
+    <EditText
+        android:id="@+id/etKonfirmasiPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Konfirmasi Password"
+        android:layout_below="@id/etPassword"
+        android:layout_marginTop="16dp"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:inputType="textPassword" />
+
+    <!-- Tombol Daftar -->
+    <Button
+        android:id="@+id/btnDaftar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Daftar"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#3498DB"
+        android:layout_below="@id/etKonfirmasiPassword"
+        android:layout_marginTop="24dp" />
+
+    <!-- Tombol Kembali -->
+    <Button
+        android:id="@+id/btnKembali"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kembali"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#27AE60"
+        android:layout_below="@id/btnDaftar"
+        android:layout_marginTop="16dp" />
+
+</RelativeLayout>
